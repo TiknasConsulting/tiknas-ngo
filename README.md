@@ -9,7 +9,16 @@
 
 # donation
 
-donation
+Tiknas NGO maintains the Odoo 19 donation modules used by Tiknas ERP on branch `19.0-tiknas`.
+
+| Task | Start here |
+|---|---|
+| Use the application | [User manual](docs/usr_manual/README.md) |
+| Develop, test or operate it | [Developer manual](docs/dev_manual/README.md) |
+| Check progress and outstanding work | [TODO.md](TODO.md) |
+| Identify environments and responsibilities | [INFRA.md](INFRA.md) |
+
+[Documentation index](docs/README.md) · [Tiknas ERP](../tiknas-erp/README.md) · [Vuslat](../vuslat/README.md)
 
 <!-- /!\ do not modify below this line -->
 
