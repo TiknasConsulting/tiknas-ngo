@@ -16,4 +16,4 @@ Der Fork liefert Odoo-19-Module aus dem Zweig `19.0-tiknas`. Prüfe vor Änderun
 
 OCA-Modultexte bleiben unter `donation/readme/` und `donation_base/readme/`. Beachte die generierten Bereiche im Root-README sowie die Lizenzen in den Manifesten. Töpfe, Website, Antragsprüfung und Ortsdaten gehören zum [ERP](../../../tiknas-erp/docs/dev_manual/README.md) und den [Vuslat-Anforderungen](../../../vuslat/docs/dev_manual/README.md).
 
-[Stand und Aufgaben](../../TODO.md) · [Infrastruktur](../../INFRA.md)
+[Stand und Aufgaben](../../TODO.md) · [Infrastruktur](INFRA.md)
